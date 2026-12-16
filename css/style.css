@@ -311,3 +311,6 @@ footer{border-top:1px solid var(--line);background:var(--coal-2);padding:2.4rem 
   .breakdown-inner{flex-direction:column;align-items:flex-start}
   .breakdown .btn{width:100%}
 }
+
+.crew-grid.crew-grid--two{grid-template-columns:repeat(2,1fr)}
+@media (max-width:720px){.crew-grid.crew-grid--two{grid-template-columns:1fr}}
